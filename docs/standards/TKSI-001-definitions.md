@@ -1,4 +1,4 @@
-# TKSI-001 — Definitions and Terminology
+# TKSI-001 — Cara Menulis Definisi
 Versi 1.0 | Status: baseline standar editorial
 
 ## Tujuan
